@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martial Arts Studio App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            color: #1e293b;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <!-- Main Navigation Bar -->
+    <header class="bg-white shadow-sm py-4">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="#home" class="text-2xl font-bold text-gray-800">Martial Arts Studio</a>
+            <nav>
+                <ul class="flex space-x-6 text-lg font-medium">
+                    <li><a href="#home" class="text-gray-600 hover:text-blue-600 transition duration-300">Home</a></li>
+                    <li><a href="#about" class="text-gray-600 hover:text-blue-600 transition duration-300">About</a></li>
+                    <li><a href="#features" class="text-gray-600 hover:text-blue-600 transition duration-300">Features</a></li>
+                    <li><a href="#privacy" class="text-gray-600 hover:text-blue-600 transition duration-300">Privacy & Deletion</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Sections -->
+    <main class="flex-grow container mx-auto p-8 space-y-16">
+
+        <!-- Home Section -->
+        <section id="home" class="text-center py-20 px-4 bg-white rounded-xl shadow-lg">
+            <h1 class="text-5xl font-extrabold text-blue-800 mb-4">Welcome to the Martial Arts Studio App</h1>
+            <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                Your ultimate companion for managing your martial arts dojo with ease and precision. Streamline student records, track progress, and foster community.
+            </p>
+            <a href="#features" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300">Learn More</a>
+        </section>
+
+        <!-- About Section (Placeholder) -->
+        <section id="about" class="py-12 px-4 bg-white rounded-xl shadow-lg">
+            <h2 class="text-4xl font-bold text-gray-800 mb-6 text-center">About Our App</h2>
+            <div class="prose max-w-none mx-auto text-gray-700">
+                <p>The Martial Arts Studio app was built by martial artists, for martial artists. Our mission is to provide dojo owners and instructors with a powerful, intuitive tool to manage their operations, allowing them to focus on what truly matters: teaching and training. We understand the unique needs of a martial arts community and have designed every feature to support growth, engagement, and discipline.</p>
+                <p>We are committed to continuous improvement, with regular updates based on feedback from our users. Our goal is to be more than just a management tool; we aim to be a partner in your dojo's success.</p>
+            </div>
+        </section>
+
+        <!-- Features Section (Placeholder) -->
+        <section id="features" class="py-12 px-4 bg-white rounded-xl shadow-lg">
+            <h2 class="text-4xl font-bold text-gray-800 mb-6 text-center">Key Features</h2>
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-2">Student Management</h3>
+                    <p class="text-gray-600">Easily manage student profiles, belt ranks, and personal information.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-2">Attendance Tracking</h3>
+                    <p class="text-gray-600">Simplify attendance with a few taps and get real-time insights.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-2">Progress Reporting</h3>
+                    <p class="text-gray-600">Track student progress, test results, and provide feedback.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Privacy & Deletion Section -->
+        <section id="privacy" class="py-12 px-4 bg-white rounded-xl shadow-lg">
+            <h2 class="text-4xl font-bold text-gray-800 mb-6 text-center">Privacy & Deletion</h2>
+            <div class="prose max-w-none mx-auto text-gray-700">
+                <p>Welcome to the account deletion request page for the Martial Arts Studio app. Please follow the instructions below to request removal of your personal data.</p>
+                
+                <h3 class="text-2xl font-semibold mt-8 mb-4">Martial Arts Studio – Data Deletion Request</h3>
+                <p>If you would like us to delete your personal data associated with the **Martial Arts Studio** app, please follow the instructions below:</p>
+                <hr class="my-4 border-gray-300">
+                
+                <h4 class="text-xl font-semibold mb-2">📧 How to request data deletion</h4>
+                <p>Please send an email to: **<a href="mailto:jcworldtkd.jh@gmail.com" class="text-blue-600 hover:underline">jcworldtkd.jh@gmail.com</a>**</p>
+                <p>Use the subject line: `Martial Arts Studio Data Deletion Request`</p>
+                <p>Include in your email:</p>
+                <ul class="list-disc list-inside ml-4">
+                    <li>Your full name</li>
+                    <li>The email address or phone number you used to register in the Martial Arts Studio app</li>
+                </ul>
+                <hr class="my-4 border-gray-300">
+                
+                <h4 class="text-xl font-semibold mb-2">🗑️ Data we delete</h4>
+                <ul class="list-disc list-inside ml-4">
+                    <li>Student profile information</li>
+                    <li>Attendance records</li>
+                    <li>Test results</li>
+                    <li>Saved goals and feedback</li>
+                </ul>
+                <hr class="my-4 border-gray-300">
+                
+                <h4 class="text-xl font-semibold mb-2">📁 Data we retain</h4>
+                <ul class="list-disc list-inside ml-4">
+                    <li>Payment history (retained for legal/accounting purposes for up to 1 year)</li>
+                </ul>
+                <hr class="my-4 border-gray-300">
+                
+                <h4 class="text-xl font-semibold mb-2">⏱️ Processing Time</h4>
+                <p>Your request will be processed within **7 business days**. You will receive a confirmation email once your data has been deleted.</p>
+                <hr class="my-4 border-gray-300">
+                
+                <h4 class="text-xl font-semibold mb-2">📞 Contact</h4>
+                <p>Developer: **Jaehyun Um**</p>
+                <p>Email: **<a href="mailto:jcworldtkd.jh@gmail.com" class="text-blue-600 hover:underline">jcworldtkd.jh@gmail.com</a>**</p>
+                <p>Phone: **(943) 267-2837**</p>
+                <hr class="my-4 border-gray-300">
+                
+                <p class="text-center font-semibold">Thank you for using **Martial Arts Studio**.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white text-center p-6 mt-16">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row justify-center items-center md:space-x-8 space-y-2 md:space-y-0 text-sm">
+                <a href="#about" class="hover:text-blue-400 transition duration-300">About</a>
+                <a href="mailto:jcworldtkd.jh@gmail.com" class="hover:text-blue-400 transition duration-300">Contact</a>
+                <a href="#" class="hover:text-blue-400 transition duration-300">Follow</a>
+            </div>
+            <p class="mt-4 text-xs">
+                Email: jcworldtkd.jh@gmail.com | Phone: (943) 267-2837
+            </p>
+            <p class="mt-2 text-sm">&copy; 2024 Martial Arts Studio. All rights reserved.</p>
+        </div>
+    </footer>
+    
+</body>
+</html>
